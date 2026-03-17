@@ -1,0 +1,81 @@
+{
+  "resumeDatas": [
+    {
+      "id": "a6b0",
+      "fullName": "sakeer Hussain",
+      "jobTitle": "Full-Stack Developer",
+      "location": "Kollam",
+      "email": "sakeer@gmail.com",
+      "phoneNumber": "8848339090",
+      "gitHub": "sakeer",
+      "linkedin": "sakeer hussain",
+      "portfolio": "sh.dev",
+      "courseName": "sdfg",
+      "collegeName": "sdfg",
+      "university": "sdfg",
+      "yearOfPassout": "sdfg",
+      "jobOfWork": "sdfg",
+      "companyName": "sdfg",
+      "locationOfWork": "sdfg",
+      "durationOfWork": "sdfggdsfg",
+      "skills": [
+        "React",
+        "Node",
+        "Express",
+        "Angular",
+        "MongoDB"
+      ],
+      "summary": "I am a passionate fullsdfgsdgsdfg-stack developer with hands on experience in React, Node ..."
+    },
+    {
+      "id": "c25b",
+      "fullName": "Sakeer Hussain ",
+      "jobTitle": "React Developer",
+      "location": "Trivandrum",
+      "email": "sh.25solid@gmail.com",
+      "phoneNumber": "8848339090",
+      "gitHub": "sakeer",
+      "linkedin": "sakeer ",
+      "portfolio": "sakeer",
+      "courseName": "asdfadsfsdf",
+      "collegeName": "Younus college of Engineering and Technology",
+      "university": "KTU",
+      "yearOfPassout": "2020",
+      "jobOfWork": "Internship",
+      "companyName": "Luminar Technolab",
+      "locationOfWork": "Trivandrum",
+      "durationOfWork": "6 month",
+      "skills": [
+        "Express",
+        "Angular",
+        "MongoDB",
+        "Node",
+        "React"
+      ],
+      "summary": "I am a full stack developer proficient in using MERN stack"
+    },
+    {
+      "id": "da5e",
+      "fullName": "qwertyu",
+      "jobTitle": "qwerty",
+      "location": "qwerty",
+      "email": "qwer@df.codnf",
+      "phoneNumber": "adfadf",
+      "gitHub": "adsf",
+      "linkedin": "adsfadsf",
+      "portfolio": "adsf",
+      "courseName": "adsfadsf",
+      "collegeName": "asdf",
+      "university": "asdf",
+      "yearOfPassout": "asdf",
+      "jobOfWork": "asdfasd",
+      "companyName": "asdf",
+      "locationOfWork": "adsf",
+      "durationOfWork": "asdf",
+      "skills": [
+        "Express"
+      ],
+      "summary": "I am a full stack developer, Proficient in using MERN Stack......adsfasdf"
+    }
+  ]
+}
